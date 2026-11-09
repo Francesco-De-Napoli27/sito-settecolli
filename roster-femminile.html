@@ -98,22 +98,28 @@
         }
 
         .player-image-container {
-            width: 100%;
-            height: 300px;
-            background-color: #111832;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-            position: relative;
-        }
+    width: 100%;
+    height: 320px; /* Aumentato leggermente per dare più respiro */
+    background-color: #111832;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+}
 
-        .player-image-container img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            object-position: top;
-        }
+.player-image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center; /* Centra orizzontalmente e ancora in alto verticalmente per prendere il viso */
+    transition: transform 0.5s ease;
+}
+
+/* Effetto zoom opzionale e gradevole al passaggio del mouse sulla card */
+.player-card:hover .player-image-container img {
+    transform: scale(1.05);
+}
 
         .player-info {
             width: 100%;
@@ -190,12 +196,12 @@
             <!-- Giocatore 1 -->
             <div class="player-card">
                 <div class="player-image-container">
-                    <img src="" alt="Giocatore">
+                    <img src="images/Roster Femminile/Barba5.jpg" alt="Giocatore">
                 </div>
                 <div class="player-info">
-                    <div class="player-number"> / </div>
+                    <div class="player-number"> 3 </div>
                     <div class="player-details">
-                        <h3 class="player-name"> / </h3>
+                        <h3 class="player-name"> Barba Felicia </h3>
                         <p class="player-role">Schiacciatore</p>
                     </div>
                 </div>
@@ -204,13 +210,13 @@
             <!-- Giocatore 2 -->
             <div class="player-card">
                 <div class="player-image-container">
-                    <img src="" alt="Giocatore">
+                    <img src="images/Roster Femminile/Ciardullo2.jpg" alt="Giocatore">
                 </div>
                 <div class="player-info">
-                    <div class="player-number"> / </div>
+                    <div class="player-number"> 16 </div>
                     <div class="player-details">
-                        <h3 class="player-name"> / </h3>
-                        <p class="player-role">Palleggiatore</p>
+                        <h3 class="player-name"> Ciardullo Francesca </h3>
+                        <p class="player-role">Opposto/Centrale</p>
                     </div>
                 </div>
             </div>
@@ -218,12 +224,12 @@
             <!-- Giocatore 3 -->
             <div class="player-card">
                 <div class="player-image-container">
-                    <img src="" alt="Giocatore">
+                    <img src="images/Roster Femminile/Cutrera5.jpg" alt="Giocatore">
                 </div>
                 <div class="player-info">
-                    <div class="player-number">5</div>
+                    <div class="player-number">10</div>
                     <div class="player-details">
-                        <h3 class="player-name"> / </h3>
+                        <h3 class="player-name"> Cutrera Vittoria </h3>
                         <p class="player-role">Schiacciatore</p>
                     </div>
                 </div>
@@ -232,13 +238,13 @@
             <!-- Giocatore 4 -->
             <div class="player-card">
                 <div class="player-image-container">
-                    <img src="" alt="Giocatore">
+                    <img src="images/Roster Femminile/D'Andrea5.jpg" alt="Giocatore">
                 </div>
                 <div class="player-info">
-                    <div class="player-number"> / </div>
+                    <div class="player-number"> 11 </div>
                     <div class="player-details">
-                        <h3 class="player-name"> / </h3>
-                        <p class="player-role">Palleggiatore</p>
+                        <h3 class="player-name"> D'Andrea Benedetta </h3>
+                        <p class="player-role">Centrale</p>
                     </div>
                 </div>
             </div>
@@ -246,12 +252,12 @@
             <!-- Giocatore 5 -->
             <div class="player-card">
                 <div class="player-image-container">
-                    <img src="" alt="Giocatore">
+                    <img src="images/Roster Femminile/Ferrari4.jpg" alt="Giocatore">
                 </div>
                 <div class="player-info">
-                    <div class="player-number"> / </div>
+                    <div class="player-number"> 20 </div>
                     <div class="player-details">
-                        <h3 class="player-name"> / </h3>
+                        <h3 class="player-name"> Ferrari Costanza </h3>
                         <p class="player-role">Libero</p>
                     </div>
                 </div>
@@ -260,13 +266,111 @@
             <!-- Giocatore 6 -->
             <div class="player-card">
                 <div class="player-image-container">
-                    <img src="" alt="Giocatore">
+                    <img src="images/Roster Femminile/Fusinato4.jpg" alt="Giocatore">
                 </div>
                 <div class="player-info">
-                    <div class="player-number"> / </div>
+                    <div class="player-number"> 15 </div>
                     <div class="player-details">
-                        <h3 class="player-name"> / </h3>
-                        <p class="player-role">Opposto</p>
+                        <h3 class="player-name"> Fusinato Nicole </h3>
+                        <p class="player-role">Libero</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Giocatore 7 -->
+            <div class="player-card">
+                <div class="player-image-container">
+                    <img src="images/Roster Femminile/Pellicori3.jpg" alt="Giocatore">
+                </div>
+                <div class="player-info">
+                    <div class="player-number"> 4 </div>
+                    <div class="player-details">
+                        <h3 class="player-name"> Pellicori Alessia </h3>
+                        <p class="player-role">Schiacciatrice</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Giocatore 8 -->
+            <div class="player-card">
+                <div class="player-image-container">
+                    <img src="images/Roster Femminile/Spinelli8.jpg" alt="Giocatore">
+                </div>
+                <div class="player-info">
+                    <div class="player-number"> 5 </div>
+                    <div class="player-details">
+                        <h3 class="player-name"> Spinelli Greta </h3>
+                        <p class="player-role">Palleggiatore</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Giocatore 9 -->
+            <div class="player-card">
+                <div class="player-image-container">
+                    <img src="images/Roster Femminile/" alt="Giocatore">
+                </div>
+                <div class="player-info">
+                    <div class="player-number"> 13 </div>
+                    <div class="player-details">
+                        <h3 class="player-name"> Garofalo Celeste </h3>
+                        <p class="player-role">Palleggiatore</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Giocatore 10 -->
+            <div class="player-card">
+                <div class="player-image-container">
+                    <img src="images/Roster Femminile/" alt="Giocatore">
+                </div>
+                <div class="player-info">
+                    <div class="player-number"> 18 </div>
+                    <div class="player-details">
+                        <h3 class="player-name"> De Pandis Consuelo </h3>
+                        <p class="player-role">Centrale</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Giocatore 11 -->
+            <div class="player-card">
+                <div class="player-image-container">
+                    <img src="images/Roster Femminile/" alt="Giocatore">
+                </div>
+                <div class="player-info">
+                    <div class="player-number"> 17 </div>
+                    <div class="player-details">
+                        <h3 class="player-name"> Pellicone Veronica </h3>
+                        <p class="player-role">Centrale</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Giocatore 12 -->
+            <div class="player-card">
+                <div class="player-image-container">
+                    <img src="images/Roster Femminile/" alt="Giocatore">
+                </div>
+                <div class="player-info">
+                    <div class="player-number"> 19 </div>
+                    <div class="player-details">
+                        <h3 class="player-name"> Bruni Greta </h3>
+                        <p class="player-role">Schiacciatrice</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Giocatore 13 -->
+            <div class="player-card">
+                <div class="player-image-container">
+                    <img src="images/Roster Femminile/" alt="Giocatore">
+                </div>
+                <div class="player-info">
+                    <div class="player-number"> 1 </div>
+                    <div class="player-details">
+                        <h3 class="player-name"> Consoli Alessia </h3>
+                        <p class="player-role">Schiacciatrice</p>
                     </div>
                 </div>
             </div>
