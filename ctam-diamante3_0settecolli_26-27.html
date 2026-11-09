@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CTAM - Diamante Sport 3 vs 0 Acli Settecolli Castrolibero - Polisportiva Acli Settecolli</title>
+    <link rel="icon" href="images/Logo nuovo Settecolli_favicon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: #060919;
+            color: #ffffff;
+            margin: 0;
+            padding-top: 50px;
+        }
+
+        .gallery-hero {
+            background-color: #060919;
+            padding: 50px 40px;
+            text-align: left;
+            border-bottom: 2px solid #ff2800;
+        }
+
+        .gallery-hero h1 {
+            max-width: 1300px;
+            margin: 0 auto;
+            font-size: 3rem;
+            text-transform: uppercase;
+            font-weight: 900;
+            color: #ffffff;
+            letter-spacing: 2px;
+        }
+
+        .gallery-container {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .back-btn-container {
+            margin-bottom: 30px;
+        }
+
+        .back-btn {
+            display: inline-block;
+            background-color: transparent;
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            padding: 10px 24px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            border-radius: 4px;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .back-btn:hover {
+            background-color: #ff2800;
+            border-color: #ff2800;
+        }
+
+        /* --- GRIGLIA DELLE 58 FOTO --- */
+        .match-photos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .photo-item {
+            background-color: #0d1326;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 6px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .photo-item:hover {
+            transform: translateY(-3px);
+            border-color: #ff2800;
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            display: block;
+            cursor: pointer;
+        }
+
+        .photo-actions {
+            padding: 10px;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.2);
+        }
+
+        .download-photo-btn {
+            display: inline-block;
+            width: 100%;
+            background-color: #ff2800;
+            color: #ffffff;
+            text-align: center;
+            padding: 6px 0;
+            font-size: 0.8rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            text-decoration: none;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+
+        .download-photo-btn:hover {
+            background-color: #cc2000;
+        }
+
+        @media (max-width: 600px) {
+            .gallery-hero h1 {
+                font-size: 2.2rem;
+            }
+            .match-photos-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body class="not-top-page">
+
+    <div id="navbar-container"></div>
+
+    <!-- HERO HEADER -->
+    <section class="gallery-hero">
+        <h1>Diamante Sport 3 - 0 Acli Settecolli Castrolibero</h1>
+    </section>
+
+    <!-- CONTENITORE PRINCIPALE SOTTO LA LINEA ROSSA -->
+    <div class="gallery-container">
+        
+        <!-- Pulsante Torna Indietro -->
+        <div class="back-btn-container">
+            <a href="galleria-partite.html" class="back-btn">Torna Indietro</a>
+        </div>
+
+        <!-- GRIGLIA FOTO GENERATA AUTOMATICAMENTE -->
+        <div class="match-photos-grid" id="photoGrid"></div>
+
+    </div>
+
+
+    <div id="footer-container"></div>
+
+    <!-- SCRIPT -->
+    <script src="script.js"></script>
+    <script type="module" src="auth.js"></script>
+    <script src="i18n.js"></script>
+
+    <script>
+        // Numero totale delle foto della partita
+        const totalPhotos = 58; 
+        
+        // Percorso della cartella specifica della partita e prefisso dei file
+        // Esempio: se i file si chiamano foto_1.JPG, foto_2.JPG...
+        const folderPath = "images/CTAM_Diamante3-0Settecolli_26/"; 
+        const filePrefix = "foto";
+        const fileExtension = ".JPG";
+
+        const gridContainer = document.getElementById("photoGrid");
+
+        // Ciclo per generare dinamicamente ogni card
+        for (let i = 1; i <= totalPhotos; i++) {
+            const fileName = `${folderPath}${filePrefix}${i}${fileExtension}`;
+
+            // Crea il blocco HTML per ogni singola foto
+            const photoItem = document.createElement("div");
+            photoItem.className = "photo-item";
+
+            photoItem.innerHTML = `
+                <a href="${fileName}" target="_blank">
+                    <img src="${fileName}" alt="Foto ${i} Partita" loading="lazy">
+                </a>
+                <div class="photo-actions">
+                    <a href="${fileName}" download class="download-photo-btn">Scarica HD</a>
+                </div>
+            `;
+
+            gridContainer.appendChild(photoItem);
+        }
+    </script>
+
+</body>
+</html>
